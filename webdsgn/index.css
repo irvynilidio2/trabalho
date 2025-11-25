@@ -1,0 +1,377 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&family=Montserrat:wght@700&display=swap');
+:root {
+    /* Cores Dark Mode e Destaque Tech */
+    --cor-fundo: #1e1e1e; /* Fundo Principal Escuro */
+    --cor-fundo-card: #2c2c2c; /* Fundo dos Cards/Seções */
+    --cor-primaria: #ffffff; /* Texto Principal Branco */
+    --cor-secundaria: #b3b3b3; /* Texto Secundário (cinza claro) */
+    --cor-destaque: #ff6e40; /* Laranja Elétrico VIBRANTE */
+    --cor-shadow: #000000;
+    --cor-borda: #444444;
+    --cor-link: #49a7c3; /* Um azul para links normais */
+    --cor-erro: #e74c3c;
+    --cor-placeholder: #7f8c8d;
+    --font-principal: 'Roboto Mono', monospace; /* Fonte com estilo de código */
+    --font-titulo: 'Montserrat', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-principal);
+    line-height: 1.6;
+    background-color: var(--cor-fundo);
+    color: var(--cor-secundaria);
+    margin: 0;
+    padding: 0;
+    padding-top: 60px;
+}
+
+/* 1. LAYOUT PRINCIPAL (Duas Colunas) */
+.curriculo-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.principal-content {
+    flex: 3; /* Coluna maior (70%) */
+}
+
+.sidebar {
+    flex: 1.5; /* Coluna menor (30%) */
+    position: sticky;
+    top: 90px;
+    background-color: var(--cor-fundo-card);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.content-block,
+.card {
+    background-color: var(--cor-fundo-card);
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    border-left: 5px solid var(--cor-destaque);
+}
+
+/* 2. HEADER E NAV */
+.navbar {
+    background-color: var(--cor-fundo-card);
+    height: 60px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    padding: 0 20px;
+}
+
+.nav-logo {
+    color: var(--cor-destaque);
+    font-family: var(--font-titulo);
+    font-size: 1.3rem;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    color: var(--cor-primaria);
+    text-decoration: none;
+    padding: 5px 0;
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--cor-destaque);
+    border-bottom: 2px solid var(--cor-destaque);
+}
+
+header {
+    background-color: var(--cor-fundo-card);
+    padding: 40px 0;
+    text-align: center;
+    border-bottom: 3px solid var(--cor-destaque);
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header h1 {
+    color: var(--cor-destaque);
+    font-size: 3.5rem;
+    margin: 0;
+    font-family: var(--font-titulo);
+    letter-spacing: 4px;
+}
+
+.subtitulo {
+    font-size: 1.2rem;
+    color: var(--cor-primaria);
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+.header-info span {
+    margin: 0 15px;
+    color: var(--cor-secundaria);
+    font-size: 0.9rem;
+}
+
+.link-destaque {
+    color: var(--cor-destaque);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.link-destaque:hover {
+    color: var(--cor-primaria);
+}
+
+
+/* 3. TÍTULOS E TEXTO */
+h2 {
+    color: var(--cor-primaria);
+    font-size: 1.4rem;
+    margin-top: 0;
+    border-bottom: 1px dashed var(--cor-borda);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-family: var(--font-principal);
+    font-weight: 700;
+}
+
+h3 {
+    color: var(--cor-destaque);
+    font-size: 1.2rem;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.sub-titulo {
+    color: var(--cor-primaria);
+    margin-top: 30px;
+    border-bottom: 1px dotted var(--cor-borda);
+    padding-bottom: 5px;
+}
+
+/* 4. HABILIDADES E FORMAÇÃO */
+.skills-list p {
+    margin: 8px 0;
+    font-size: 0.95rem;
+}
+
+.skills-list strong {
+    color: var(--cor-primaria);
+}
+
+.soft-skills-lista {
+    list-style: none;
+    padding-left: 0;
+}
+
+.soft-skills-lista li {
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.soft-skills-lista li::before {
+    content: 'λ'; /* Um símbolo técnico (lambda) */
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--cor-destaque);
+    font-weight: 700;
+}
+
+.formacao-item {
+    padding: 15px;
+    background-color: #383838;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    border-left: 3px solid var(--cor-link);
+}
+
+.data {
+    color: var(--cor-destaque);
+    font-size: 0.85rem;
+    margin-bottom: 10px !important;
+}
+
+.certificacoes-lista li {
+    margin-bottom: 8px;
+    border-left: 3px solid var(--cor-destaque);
+    padding-left: 10px;
+    font-size: 0.95rem;
+}
+
+/* 5. PROJETOS */
+.projetos-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Apenas uma coluna na principal, para ser limpo */
+    gap: 20px;
+}
+
+.projeto-card {
+    background: #383838;
+    padding: 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    transition: background-color 0.3s, transform 0.2s, border-left 0.3s;
+    border-left: 5px solid var(--cor-link);
+}
+
+.projeto-card:hover {
+    transform: translateY(-5px);
+    background-color: #404040;
+    border-left: 5px solid var(--cor-destaque);
+}
+
+.projeto-card h3 {
+    color: var(--cor-primaria);
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.projeto-card p {
+    color: var(--cor-secundaria);
+    font-size: 0.85rem;
+}
+
+/* 6. FORMULÁRIO */
+.contato-form input,
+.contato-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 4px;
+    background-color: #383838;
+    color: var(--cor-primaria);
+    box-sizing: border-box;
+    font-family: var(--font-principal);
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.contato-form input::placeholder,
+.contato-form textarea::placeholder {
+    color: var(--cor-placeholder);
+}
+
+.contato-form input:focus,
+.contato-form textarea:focus {
+    outline: none;
+    border-color: var(--cor-destaque);
+    box-shadow: 0 0 5px var(--cor-destaque);
+}
+
+.form-grupo label {
+    color: var(--cor-primaria);
+    font-weight: 700;
+    margin-bottom: 5px;
+    display: block;
+}
+
+button[type="submit"] {
+    background-color: var(--cor-destaque);
+    color: var(--cor-texto-claro);
+    padding: 10px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 700;
+    font-family: var(--font-principal);
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button[type="submit"]:hover {
+    background-color: #e65220; /* Laranja mais escuro */
+    transform: translateY(-2px);
+}
+
+/* 7. FOOTER E MODAL (ajustes de cor) */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: var(--cor-shadow);
+    color: var(--cor-secundaria);
+    margin-top: 3rem;
+    font-size: 0.85rem;
+}
+
+.modal-conteudo {
+    background-color: var(--cor-fundo-card);
+    color: var(--cor-secundaria);
+}
+
+.modal-conteudo h3 {
+    color: var(--cor-destaque);
+}
+
+.modal-fechar {
+    color: var(--cor-secundaria);
+}
+
+.modal-fechar:hover {
+    color: var(--cor-destaque);
+}
+
+/* 8. MEDIA QUERIES para responsividade */
+@media (max-width: 900px) {
+    .curriculo-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        position: static; /* Remove sticky */
+        width: 100%;
+        order: -1; /* Move a sidebar para cima no mobile */
+    }
+
+    .principal-content {
+        width: 100%;
+    }
+
+    .header-info span {
+        display: block;
+        margin: 5px 0;
+    }
+
+    header h1 {
+        font-size: 2.5rem;
+        letter-spacing: 2px;
+    }
+}
+
+/* Remove a lista de navegação em telas pequenas, foco no scroll */
+@media (max-width: 600px) {
+    .nav-menu {
+        display: none;
+    }
+}

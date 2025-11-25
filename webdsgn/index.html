@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irvyn de Paula Ilidio - Currículo Profissional</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="#header" class="nav-logo">IRVYN P. ILIDIO</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#principal" class="nav-link">Perfil</a></li>
+                <li class="nav-item"><a href="#projetos-sec" class="nav-link">Projetos</a></li>
+                <li class="nav-item"><a href="#formacao-sec" class="nav-link">Formação</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="header">
+        <div class="header-content">
+            <h1>IRVYN DE PAULA ILIDIO</h1>
+            <p class="subtitulo">Desenvolvedor Full Stack Júnior | Cloud/DevOps</p>
+            <div class="header-info">
+                <span>📍 Mato Grosso, MT</span>
+                <span>📧 irvyn.ilidio@email.com</span>
+                <span>🔗 <a href="https://www.google.com/search?q=linkedin.com/in/irvyndepaula" target="_blank" class="link-destaque">LinkedIn</a></span>
+                <span>💻 <a href="https://www.google.com/search?q=github.com/irvynp" target="_blank" class="link-destaque">GitHub</a></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="curriculo-container">
+        <aside class="sidebar">
+            <section id="habilidades-tecnicas" class="card">
+                <h2>// Habilidades Técnicas</h2>
+                <div class="skills-list">
+                    <p><strong>Linguagens:</strong> JavaScript, TypeScript, Python, SQL, HTML/CSS.</p>
+                    <p><strong>Frameworks:</strong> React, Node.js, Express, NestJS, Tailwind CSS.</p>
+                    <p><strong>Banco de Dados:</strong> PostgreSQL, MongoDB, Prisma ORM, Redis.</p>
+                    <p><strong>Cloud/DevOps:</strong> Docker, AWS (Lambda, S3, SQS), Git, CI/CD.</p>
+                    <p><strong>Metodologia:</strong> Scrum, TDD, Clean Code.</p>
+                </div>
+            </section>
+
+            <section id="soft-skills" class="card">
+                <h2>// Soft Skills</h2>
+                <ul class="soft-skills-lista">
+                    <li>Resolução de Problemas Complexos</li>
+                    <li>Foco em Qualidade e Clean Code</li>
+                    <li>Comunicação e Colaboração Ágil</li>
+                    <li>Aprendizado Contínuo (Fast Learner)</li>
+                </ul>
+            </section>
+        </aside>
+
+        <div class="principal-content" id="principal">
+            <section id="sobre" class="content-block">
+                <h2>// Resumo Profissional</h2>
+                <p>Estudante do 7º período de Sistemas de Informação na UFMT, combinando base teórica sólida com experiência prática em desenvolvimento *Full Stack (MERN/PERN). Possuo forte interesse em arquitetura de software, escalabilidade e otimização de performance. Busco uma posição Júnior onde possa integrar minhas habilidades em desenvolvimento e **Cloud Computing* para entregar soluções robustas e inovadoras.</p>
+            </section>
+
+            <section id="projetos-sec" class="content-block">
+                <h2>// Projetos Destacados</h2>
+                <div id="projetos-lista" class="projetos-grid">
+                    </div>
+            </section>
+
+            <section id="formacao-sec" class="content-block">
+                <h2>// Formação Acadêmica</h2>
+                <div class="formacao-item">
+                    <h3>Bacharelado em Sistemas de Informação</h3>
+                    <p><strong>Universidade Federal de Mato Grosso (MT)</strong></p>
+                    <p class="data">01/2023 – Previsão: 12/2026</p>
+                    <p class="detalhes">Participação em projetos de pesquisa sobre Machine Learning e membro do PET focado em DevOps.</p>
+                </div>
+
+                <h3 class="sub-titulo">// Cursos e Certificações</h3>
+                <ul class="certificacoes-lista">
+                    <li>AWS Certified Cloud Practitioner (Em andamento)</li>
+                    <li>Curso "Arquitetura de Microsserviços com Docker" (40h)</li>
+                </ul>
+            </section>
+
+            <section id="contato" class="content-block">
+                <h2>// Entre em Contato</h2>
+                <form id="form-contato" class="contato-form">
+                    <div class="form-grupo">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+                        <span class="erro-msg" id="erro-nome"></span>
+                    </div>
+
+                    <div class="form-grupo">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="seu.melhor@email.com">
+                        <span class="erro-msg" id="erro-email"></span>
+                    </div>
+
+                    <div class="form-grupo">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Detalhe sua proposta ou dúvida aqui."></textarea>
+                        <span class="erro-msg" id="erro-mensagem"></span>
+                    </div>
+
+                    <button type="submit">Enviar Mensagem </button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>Irvyn Ilidio | Currículo Desenvolvido com Foco em Clean Code e Design UX.</p>
+    </footer>
+
+    <div id="modal-projeto" class="modal">
+        <div class="modal-conteudo">
+            <span class="modal-fechar">&times;</span>
+            <h3 id="modal-titulo"></h3>
+            <p id="modal-descricao"></p>
+            <p><strong>Tecnologias:</strong> <span id="modal-tecnologias"></span></p>
+            <img id="modal-imagem" src="" alt="Imagem do Projeto">
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
